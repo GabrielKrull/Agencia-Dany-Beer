@@ -81,14 +81,20 @@ O site deve ser desenvolvido como projeto de portfólio e também para uso real.
 - Evitar soluções improvisadas, código genérico de tutorial e “AI slop”.
 - Manter o escopo prático, sem documentação formal desnecessária para o site (a documentação de contexto deste arquivo é para manter continuidade entre conversas).
 
+## Dados confirmados (13/02/2026)
+
+- **Endereço:** Rua Dinamarca, 186 — Bairro Paraíso, Divinópolis/MG. (CEP e ponto de referência ainda não informados.)
+- **Horário:** segunda a sexta, 10h às 18h; sábado, 10h às 14h. (Domingo não informado — não assumir.)
+- **Contato público:** WhatsApp **37 9 2000-6788** (`5537920006788`).
+- Estrutura: o horário ficou como lista (`[{dias, horarios}]`) porque há mais de um período; o WhatsApp guarda só dígitos com DDI e o formato exibido é montado na tela.
+
 ## Dados ainda pendentes (não inventar)
 
-- Endereço completo, bairro e cidade.
-- Horário de funcionamento.
-- WhatsApp/telefone e qual contato deve aparecer publicamente.
+- CEP e ponto de referência ("ao lado do…") do endereço.
 - Logo/identidade visual existente (se houver) e cores preferidas.
-- Fotos reais da agência, fachada, espaço e balcão (se possível).
-- Outros detalhes operacionais que a mãe do Gabriel confirmar.
+- Fotos reais da agência, fachada, espaço e balcão (Gabriel vai enviar depois).
+- Instagram/redes sociais, se houver.
+- Outros detalhes operacionais que a mãe do Gabriel confirmar (ex.: limites ou horário de coleta para vendedores).
 
 ## Decisões / estado atual
 
@@ -115,6 +121,16 @@ O site deve ser desenvolvido como projeto de portfólio e também para uso real.
 - Verificação: `npm run lint` limpo, `npm run build` OK, build servido com HTTP 200 e dados presentes no bundle.
 - **Pendente de verificação visual**: abrir `npm run dev` no navegador (etapa do Gabriel).
 - Próxima: **Etapa 2** — `tokens.css` + `base.css` + componente `Header`.
+
+### Estado do projeto (Etapa 2 concluída — 13/02/2026)
+
+- `src/styles/tokens.css` — design tokens: paleta (amarelo/grafite/off-white/terracota), tipografia do sistema, escala de espaçamento 4px, raios, `--largura-conteudo`, `--altura-cabecalho` e `--cor-foco` (sobrescrito para amarelo dentro do cabeçalho escuro).
+- `src/styles/base.css` — reset mínimo próprio (sem biblioteca), `scroll-padding-top` para o cabeçalho fixo, `prefers-reduced-motion`, `:focus-visible`, utilitário `.container` e `.skip-link`.
+- `src/components/Header.jsx` + `Header.module.css` — cabeçalho sticky escuro: wordmark provisório, navegação por âncoras (escondida no mobile por enquanto) e CTA de WhatsApp funcionando desde já. Itens em array + `key`.
+- `App.jsx` — skip-link, `<main id="conteudo" tabIndex={-1}>` e `loja.endereco.cidade` agora real (Divinópolis).
+- Verificação: lint limpo; build OK (20 módulos, CSS 3,16 kB / 1,23 kB gzip); classes do CSS Modules confirmadas hasheadas no bundle.
+- **Pendente de verificação visual**: Gabriel abre `npm run dev`.
+- Próxima: **Etapa 3** — menu mobile com `useState` (abrir/fechar, `Esc`, `aria-expanded`), completando o Header.
 
 ## Próximo passo ao retomar
 

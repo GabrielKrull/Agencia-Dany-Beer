@@ -1,3 +1,4 @@
+import Header from './components/Header.jsx'
 import { loja } from './data/loja.js'
 
 function App() {
@@ -6,11 +7,19 @@ function App() {
   const cidade = loja.endereco.cidade ?? 'Endereço a confirmar'
 
   return (
-    <main>
-      <h1>{loja.nome}</h1>
-      <p>{loja.descricao}</p>
-      <p>Cidade: {cidade}</p>
-    </main>
+    <>
+      <a href="#conteudo" className="skip-link">
+        Pular para o conteúdo
+      </a>
+
+      <Header />
+
+      <main id="conteudo" tabIndex={-1}>
+        <h1>{loja.nome}</h1>
+        <p>{loja.descricao}</p>
+        <p>Cidade: {cidade}</p>
+      </main>
+    </>
   )
 }
 

@@ -11,33 +11,33 @@ export const loja = {
   descricao:
     'Ponto parceiro de logística do Mercado Livre: retirada de compras, despacho de vendas e devoluções.',
 
-  // Pendente: rua, número, bairro, cidade, UF, CEP e ponto de referência.
+  // Confirmado em 13/02/2026. CEP e ponto de referência continuam pendentes.
   endereco: {
-    logradouro: null,
-    numero: null,
-    bairro: null,
-    cidade: null,
-    uf: null,
+    logradouro: 'Rua Dinamarca',
+    numero: '186',
+    bairro: 'Paraíso',
+    cidade: 'Divinópolis',
+    uf: 'MG',
     cep: null,
     referencia: null,
   },
 
-  // Pendente: dias e horários de funcionamento.
-  horario: {
-    dias: null,
-    horarios: null,
-    observacao: null,
-  },
+  // Confirmado em 13/02/2026. Domingo não informado — não assumir.
+  horario: [
+    { dias: 'Segunda a sexta', horarios: '10h às 18h' },
+    { dias: 'Sábado', horarios: '10h às 14h' },
+  ],
 
-  // Pendente: contato público que aparecerá no site.
+  // Confirmado em 13/02/2026. WhatsApp é o contato público.
   contato: {
-    whatsapp: null, // formato: só dígitos com DDI, ex.: '5511999999999'
+    whatsapp: '5537920006788', // só dígitos, com DDI 55
     telefone: null,
   },
 
   // Pendente: redes sociais que o estabelecimento queira divulgar.
   instagram: null,
 
-  // Pendente: URL do mapa/embed assim que o endereço for confirmado.
+  // Opcional: link oficial da agência no Google Maps.
+  // Se null, a seção de localização monta a busca a partir do endereço.
   mapaUrl: null,
 }
