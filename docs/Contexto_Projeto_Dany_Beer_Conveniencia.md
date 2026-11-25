@@ -1,0 +1,127 @@
+# Dany Beer Conveniência — Contexto do projeto
+
+> **Use este arquivo como fonte de contexto ao retomar o projeto.** Se o contexto da conversa se perder, envie/anexe este arquivo e diga para continuar a partir dele. Atualize o arquivo quando decisões importantes forem tomadas.
+
+## Objetivo
+
+Criar uma landing page profissional para **Dany Beer Conveniência**, um estabelecimento/ponto parceiro de logística do Mercado Livre. O site deve explicar os serviços aos clientes, reduzir dúvidas recorrentes e facilitar localização e contato. O projeto também será usado pelo Gabriel como aprendizado prático de **React** e como peça de portfólio.
+
+**Não é** uma agência de marketing, gestão de anúncios ou consultoria para vendedores. Não apresentar o site como oficial do Mercado Livre.
+
+## Operação e serviços confirmados
+
+### 1. Retirada de compras
+- Compradores podem selecionar a agência como endereço/ponto de entrega/retirada quando a opção estiver disponível no app.
+- A pessoa deve aguardar o aplicativo indicar que o pacote chegou/está disponível para retirada.
+- Para retirar, **basta o QR Code da compra**. Não é necessário documento.
+- **Qualquer pessoa que tenha o QR Code pode retirar** o pacote.
+
+### 2. Despacho de vendas de vendedores locais
+- Vendedores que residem na cidade levam suas vendas/pacotes preparados à agência.
+- A coleta logística passa no estabelecimento e recolhe os pacotes, levando-os ao centro de distribuição ou à próxima etapa do fluxo.
+- Não inventar regras de horário, limites, tipos de pacote ou procedimentos que ainda não foram informados.
+
+### 3. Devoluções de compras
+- A devolução só pode ser feita na Dany Beer Conveniência **quando o aplicativo do Mercado Livre direcionar especificamente o cliente para esse local**. Às vezes o app pode direcionar a outro local, como Correios; o cliente deve obedecer ao destino informado pelo aplicativo.
+- O cliente primeiro solicita a devolução no app e realiza os procedimentos necessários.
+- O app gera um QR Code de devolução e informa o local onde a devolução deve ser feita.
+- O cliente deve seguir as orientações do aplicativo.
+- **A embalagem é o ponto crítico e precisa ser destacado com muita clareza na página:**
+  - Embalar o produto, preferencialmente na embalagem original.
+  - Se não tiver a embalagem original, usar plástico ou caixa apropriada, que **não seja a embalagem própria do produto**.
+  - A embalagem deve estar completamente fechada e lacrada.
+  - Não pode ter buracos, aberturas ou formas de abrir facilmente.
+  - O pacote precisa chegar pronto e adequadamente embalado antes de ser entregue na agência.
+- Devoluções recebidas são encaminhadas pela coleta junto com os pacotes dos vendedores.
+
+## Conteúdo/arquitetura sugerida para a landing page
+
+1. Header: identidade/logo, navegação para serviços, localização e contato.
+2. Hero: apresentação clara do estabelecimento e proposta; CTA para localização/serviços.
+3. Visão geral dos três serviços: retirada, despacho e devolução.
+4. Seção detalhada de retirada, explicando QR Code e que não exige documento (qualquer pessoa com QR pode retirar).
+5. Seção para vendedores: como levar pedidos preparados para despacho.
+6. Seção de devoluções: seguir app, QR Code e destino indicado; aviso destacado de embalagem obrigatória e adequada.
+7. Localização: endereço, mapa e instruções de como chegar.
+8. Horário de funcionamento.
+9. FAQ com dúvidas frequentes.
+10. Contato (WhatsApp/telefone se forem fornecidos) e footer.
+
+A estrutura é uma sugestão inicial, pode ser ajustada conforme conteúdo e UX.
+
+## Direção visual inicial
+
+- Visual moderno, profissional e acolhedor, adequado a um negócio local.
+- Sugestão inicial de paleta: amarelo como destaque, grafite/preto para contraste e fundo claro.
+- Identidade própria, sem imitar o site oficial do Mercado Livre nem sugerir que a agência é o marketplace.
+- Usar fotografia real da agência/fachada/balcão quando for disponibilizada; não inventar fotos ou detalhes do estabelecimento.
+- Design responsivo, mobile-first, com CTA claro e boa legibilidade.
+- Dar especial destaque visual à instrução de embalagem nas devoluções.
+
+A identidade visual e paleta final ainda **não estão aprovadas**.
+
+## Stack e objetivo de aprendizado
+
+- React
+- Vite
+- JavaScript (sem TypeScript no início)
+- CSS
+- Git/GitHub
+- Hospedagem gratuita (possivelmente Vercel; ainda não definido)
+
+O site deve ser desenvolvido como projeto de portfólio e também para uso real.
+
+## Como ensinar / trabalhar com Gabriel
+
+- Gabriel já tem conhecimentos de HTML, CSS e JavaScript.
+- Ensinar React construindo o site, em passos pequenos, explicando os conceitos que aparecerem.
+- Não despejar blocos enormes de código sem contexto nem fazer todo o projeto de uma vez sem explicar.
+- Incentivar que ele implemente e compreenda, e depois revisar/ajudar a depurar.
+- Manter padrão profissional: acessibilidade, responsividade, semântica, SEO, desempenho, componentes reutilizáveis, validação, legibilidade, manutenção e testes quando fizer sentido.
+- Evitar soluções improvisadas, código genérico de tutorial e “AI slop”.
+- Manter o escopo prático, sem documentação formal desnecessária para o site (a documentação de contexto deste arquivo é para manter continuidade entre conversas).
+
+## Dados ainda pendentes (não inventar)
+
+- Endereço completo, bairro e cidade.
+- Horário de funcionamento.
+- WhatsApp/telefone e qual contato deve aparecer publicamente.
+- Logo/identidade visual existente (se houver) e cores preferidas.
+- Fotos reais da agência, fachada, espaço e balcão (se possível).
+- Outros detalhes operacionais que a mãe do Gabriel confirmar.
+
+## Decisões / estado atual
+
+- Nome do estabelecimento confirmado: **Dany Beer Conveniência**.
+- Descrição correta: ponto/agência parceiro de logística do Mercado Livre com retirada de compras, despacho de vendas e devoluções encaminhadas pelo app.
+- O QR Code é suficiente para retirada; não exigir documento. Quem tem o QR pode retirar.
+- Devolução: somente no endereço que o aplicativo indicar; seguir as instruções do app.
+- Embalagem segura e lacrada para devolução é requisito importante a ser comunicado com destaque.
+- O endereço ainda não foi informado.
+
+### Decisões tomadas em 13/02/2026
+
+- **Escopo de conteúdo**: o site apresenta apenas os 3 serviços de logística (retirada, despacho, devolução). Não haverá seção sobre produtos da loja de conveniência (a menos que a operação confirme e queira).
+- **Dados pendentes**: todas as seções serão construídas já, com os dados centralizados em `src/data/loja.js`. Campos `null` = pendente → a interface mostra um estado provisório claramente marcado; o dado real entra em um só arquivo.
+- **CSS**: CSS Modules por componente (recurso nativo do Vite, zero dependências) + globais `src/styles/tokens.css` (variáveis de design) e `src/styles/base.css` (reset/estilos globais).
+- **Decisões técnicas propostas e aceitas**: página única com navegação por âncoras (sem React Router); FAQ em `<details>/<summary>` nativo; menu mobile com `useState`; sem formulário de contato (link direto para WhatsApp); ícones em SVG inline (sem biblioteca); paleta âmbar `#F5B301` + grafite `#16181D` + off-white `#FAF8F3` + terracota `#C2410C` só para o aviso de embalagem (evita imitar amarelo+azul do Mercado Livre).
+
+### Estado do projeto (Etapa 1 concluída — 13/02/2026)
+
+- Scaffold criado com create-vite v9.3.4 (template React): **React 19.3, Vite 8.3, oxlint** (substitui ESLint no template oficial).
+- Boilerplate de demonstração removido; estrutura `src/components/`, `src/data/`, `src/styles/` criada.
+- `src/data/loja.js` com dados confirmados e pendências como `null`.
+- `index.html` com `lang="pt-BR"`, título e meta description.
+- Verificação: `npm run lint` limpo, `npm run build` OK, build servido com HTTP 200 e dados presentes no bundle.
+- **Pendente de verificação visual**: abrir `npm run dev` no navegador (etapa do Gabriel).
+- Próxima: **Etapa 2** — `tokens.css` + `base.css` + componente `Header`.
+
+## Próximo passo ao retomar
+
+O ambiente React + Vite já está criado (Etapa 1 concluída). Retomar pela **Etapa 2: `tokens.css` + `base.css` + componente `Header`**, seguindo o padrão de etapas pequenas com verificação. Em paralelo, continuar cobrando do Gabriel as pendências: **endereço completo (rua, bairro, cidade, CEP, ponto de referência)**, horário de funcionamento, contato público, logo/fotos reais e eventuais regras operacionais (limites/horário de coleta para vendedores). Nada disso pode ser inventado.
+
+## Como retomar com este arquivo
+
+Ao anexar/mandar este arquivo em uma nova conversa, usar uma instrução como:
+
+> “Este é o contexto do projeto Dany Beer Conveniência. Leia e continue de onde paramos. Respeite os fatos confirmados e pendências, não invente informações e me ensine React enquanto construímos o site.”
