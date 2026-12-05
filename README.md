@@ -22,5 +22,7 @@ npm run lint     # verifica o código com oxlint
 ## Estrutura
 
 - `src/data/loja.js` — fonte única de dados (endereço, horário, contato). Campos `null` = pendente, ainda não informado.
+- `src/data/` também guarda serviços, perguntas frequentes e endereço formatado.
+- `index.html` — SEO e dados para buscadores (repetem `loja.js`; atualizar os dois).
 - `src/components/` — componentes de seção.
 - `src/styles/` — tokens de design e estilos globais.

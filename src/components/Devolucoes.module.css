@@ -1,0 +1,83 @@
+.conteudo {
+  display: grid;
+  gap: var(--esp-6);
+}
+
+/* Contador CSS: números em círculos, mantendo a lista ordenada semântica */
+.passos {
+  display: grid;
+  align-content: start;
+  gap: var(--esp-3);
+  padding: 0;
+  list-style: none;
+  counter-reset: passo;
+}
+
+.passos li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--esp-4);
+  padding: var(--esp-4) var(--esp-5);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background-color: var(--cor-superficie);
+  box-shadow: var(--sombra);
+  counter-increment: passo;
+}
+
+.passos li::before {
+  content: counter(passo);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--raio-total);
+  background-color: var(--cor-azul-suave);
+  color: var(--cor-azul);
+  font-weight: var(--peso-negrito);
+}
+
+.aviso {
+  align-self: start;
+  padding: clamp(1.5rem, 4vw, 2rem);
+  border: 1px solid rgb(184 58 10 / 0.3);
+  border-top: 6px solid var(--cor-alerta);
+  border-radius: var(--raio-grande);
+  background-color: var(--cor-alerta-suave);
+}
+
+.avisoTitulo {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-3);
+  margin-bottom: var(--esp-4);
+  color: var(--cor-alerta);
+  font-size: 1.4rem;
+}
+
+.avisoTitulo svg {
+  flex-shrink: 0;
+}
+
+.avisoTexto {
+  margin-bottom: var(--esp-4);
+  font-size: 1.1rem;
+}
+
+.requisitos {
+  display: grid;
+  gap: var(--esp-3);
+  padding-left: var(--esp-5);
+}
+
+.requisitos li::marker {
+  color: var(--cor-alerta);
+}
+
+@media (min-width: 56em) {
+  .conteudo {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--esp-7);
+  }
+}

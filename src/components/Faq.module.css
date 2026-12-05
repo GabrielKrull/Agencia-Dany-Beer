@@ -1,0 +1,57 @@
+/* Linhas de texto curtas são mais fáceis de ler */
+.conteudo {
+  max-width: 52rem;
+}
+
+.item {
+  margin-bottom: var(--esp-3);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background-color: var(--cor-superficie);
+  box-shadow: var(--sombra);
+}
+
+.item[open] {
+  border-color: var(--cor-azul-claro);
+}
+
+.pergunta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-4);
+  padding: var(--esp-5);
+  border-radius: var(--raio-grande);
+  font-weight: var(--peso-semi);
+  list-style: none;
+  cursor: pointer;
+}
+
+.pergunta::-webkit-details-marker {
+  display: none;
+}
+
+.pergunta::after {
+  content: '+';
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--raio-total);
+  background-color: var(--cor-azul-suave);
+  color: var(--cor-azul);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.item[open] .pergunta::after {
+  content: '−';
+  background-color: var(--cor-amarelo);
+  color: var(--cor-noite);
+}
+
+.resposta {
+  padding: 0 var(--esp-5) var(--esp-5);
+  color: var(--cor-texto-secundario);
+}

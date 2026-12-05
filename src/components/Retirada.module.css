@@ -1,0 +1,57 @@
+.fundo {
+  border-block: 1px solid var(--cor-borda);
+  background-color: var(--cor-superficie);
+}
+
+.passos {
+  display: grid;
+  gap: var(--esp-4);
+  padding: 0;
+  list-style: none;
+}
+
+.passo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-4);
+  padding: var(--esp-5);
+  border-radius: var(--raio-grande);
+  background-color: var(--cor-fundo);
+}
+
+.numero {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--raio-total);
+  background-color: var(--cor-marinho);
+  color: var(--cor-amarelo);
+  font-size: 1.15rem;
+  font-weight: var(--peso-negrito);
+}
+
+.passoTitulo {
+  margin-bottom: var(--esp-2);
+  font-size: 1.15rem;
+}
+
+.passoTexto {
+  color: var(--cor-texto-secundario);
+}
+
+.aviso {
+  display: grid;
+  gap: var(--esp-2);
+  margin-top: var(--esp-5);
+  padding: var(--esp-5) var(--esp-6);
+  border-radius: var(--raio-grande);
+  background-color: var(--cor-amarelo);
+  color: var(--cor-noite);
+}
+
+@media (min-width: 48em) {
+  .passos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,0 +1,57 @@
+.rodape {
+  --cor-foco: var(--cor-amarelo);
+
+  padding-block: var(--esp-8) var(--esp-5);
+  border-top: 4px solid var(--cor-amarelo);
+  background-color: var(--cor-noite);
+  color: var(--cor-texto-invertido);
+  font-size: 0.95rem;
+}
+
+.grade {
+  display: grid;
+  gap: var(--esp-6);
+}
+
+.nome {
+  margin-bottom: var(--esp-2);
+  color: var(--cor-amarelo);
+  font-size: 1.15rem;
+  font-weight: var(--peso-negrito);
+}
+
+.titulo {
+  margin-bottom: var(--esp-2);
+  font-size: 1rem;
+}
+
+.endereco {
+  margin-top: var(--esp-2);
+  font-style: normal;
+}
+
+.link {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+.link:hover {
+  color: var(--cor-amarelo);
+}
+
+.base {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--esp-3);
+  margin-top: var(--esp-6);
+  padding-top: var(--esp-5);
+  border-top: 1px solid rgb(255 255 255 / 0.12);
+  font-size: 0.85rem;
+}
+
+@media (min-width: 48em) {
+  .grade {
+    grid-template-columns: 2fr 2fr 1fr;
+  }
+}

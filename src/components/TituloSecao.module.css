@@ -1,0 +1,44 @@
+.bloco {
+  max-width: 40rem;
+  margin-bottom: var(--esp-7);
+}
+
+.etiqueta {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-3);
+  margin-bottom: var(--esp-3);
+  color: var(--cor-azul);
+  font-size: 0.8rem;
+  font-weight: var(--peso-negrito);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.etiqueta::before {
+  content: '';
+  width: 2rem;
+  height: 4px;
+  border-radius: var(--raio-total);
+  background-color: var(--cor-amarelo);
+}
+
+.titulo {
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 2.5rem);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.texto {
+  margin-top: var(--esp-3);
+  color: var(--cor-texto-secundario);
+  font-size: 1.05rem;
+}
+
+.claro .etiqueta {
+  color: var(--cor-amarelo);
+}
+
+.claro .texto {
+  color: var(--cor-texto-invertido-suave);
+}

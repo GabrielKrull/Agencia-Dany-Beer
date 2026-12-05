@@ -58,7 +58,7 @@ A estrutura é uma sugestão inicial, pode ser ajustada conforme conteúdo e UX.
 - Design responsivo, mobile-first, com CTA claro e boa legibilidade.
 - Dar especial destaque visual à instrução de embalagem nas devoluções.
 
-A identidade visual e paleta final ainda **não estão aprovadas**.
+**05/12/2026:** Gabriel pediu a paleta do Mercado Livre (amarelo e azul), com visual comercial e elegante; isso substitui a paleta âmbar + grafite sugerida antes. Continua valendo: não usar logo do Mercado Livre nem sugerir que o site é oficial. Falta aprovação final.
 
 ## Stack e objetivo de aprendizado
 
@@ -145,9 +145,65 @@ O site deve ser desenvolvido como projeto de portfólio e também para uso real.
 - `base.css`: utilitário `.somente-leitor`. `App.jsx`: conteúdo provisório substituído pelo `Hero`.
 - Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px.
 
+### Estado do projeto (Etapa 5 concluída — 05/12/2026)
+
+- Seção `#servicos`: `Servicos.jsx` renderiza `src/data/servicos.js` com o componente reutilizável `CartaoServico.jsx` (props), cada um com seu CSS Module.
+- Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px.
+- Etapas 3 e 4 commitadas no branch `etapa-3-4-menu-hero`; Gabriel preferiu não juntar na `main` por enquanto.
+
+### Estado do projeto (Etapa 6 concluída — 05/12/2026)
+
+- Seção `#retirada`: `Retirada.jsx` + CSS Module, com passo a passo em `<ol>` e aviso de que basta o QR Code (sem documento; quem tiver o QR pode retirar).
+- Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px.
+
+### Estado do projeto (Etapa 7 concluída — 05/12/2026)
+
+- Seção `#vendedores`: `Vendedores.jsx` + CSS Module (faixa escura), só com fatos confirmados e link de WhatsApp com mensagem pronta.
+- Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px.
+
+### Estado do projeto (Etapa 8 concluída — 05/12/2026)
+
+- Seção `#devolucoes`: `Devolucoes.jsx` + CSS Module, passos em `<ol>` e aviso de embalagem em destaque (terracota).
+- Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px.
+
+### Estado do projeto (Etapa 9 concluída — 05/12/2026)
+
+- Seção `#visitenos`: `Localizacao.jsx` + CSS Module, com endereço, CEP e referência marcados "A confirmar", horário e link do Google Maps (sem mapa incorporado).
+- `src/data/endereco.js`: `enderecoCompleto` e `linkMapa`, usados por `Hero` e `Localizacao`.
+- Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px.
+
+### Estado do projeto (Etapa 10 concluída — 05/12/2026)
+
+- Seção `#faq`: `Faq.jsx` + CSS Module com `<details>/<summary>`; perguntas em `src/data/perguntas.js`, só com fatos confirmados. Todas as âncoras do menu têm destino.
+- Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px.
+
+### Estado do projeto (Etapa 11 concluída — 05/12/2026)
+
+- `Footer.jsx` + CSS Module: descrição, WhatsApp formatado na tela, endereço com link do mapa, horário, aviso de que não é site oficial do Mercado Livre e "Voltar ao topo". Todas as seções planejadas existem.
+- Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px; nenhuma âncora sem destino.
+
+### Estado do projeto (Etapa 12 — revisão — 05/12/2026)
+
+- SEO em `index.html`: `theme-color`, Open Graph e JSON-LD `LocalBusiness` (**repete dados de `loja.js`; atualizar os dois**).
+- `Header.jsx`: menu mobile fecha quando o foco do teclado sai do cabeçalho.
+- README atualizado.
+- Verificação: lint limpo, build OK; no navegador, sem ids repetidos, sem textos abaixo de contraste 4,5:1 e sem erros no console. Não foi rodado Lighthouse nem teste com leitor de tela ou celular real.
+
+### Estado do projeto (redesign visual — 05/12/2026)
+
+- Paleta em `tokens.css`: amarelo `#FFE600`, azul `#1F5FD0`/`#3483FA`, marinho `#1D2260`/`#12153F`; terracota só no aviso de embalagem (`--cor-alerta`).
+- Novo componente `TituloSecao`; botões compartilhados (`.botao`) e `.secao` em `base.css`; cartões de serviço com "Saiba mais"; Hero escuro com cartão de endereço, horário e WhatsApp.
+- Verificação: lint limpo, build OK; navegador em 320, 375, 840 e 1280px.
+
+### Ajustes de 05/12/2026
+
+- CEP **35500-512** e ponto de referência **"Na rua da escola"** confirmados (em `loja.js` e no JSON-LD).
+- Título do Hero: "Retirada, despacho e devolução."
+- Gabriel pediu a logo do Mercado Livre no lugar do "D". Arquivo em `src/assets/logo.png`, exibido pelo `Header` (testado em 375 e 1280px). **Antes de publicar:** conferir se as regras de marca para parceiros permitem esse uso.
+
 ## Próximo passo ao retomar
 
-**Etapa 5: visão geral dos três serviços (`#servicos`)** — retirada, despacho e devolução, com dados em array e um componente de cartão reutilizável (props). Pendências a cobrar do Gabriel: **CEP e ponto de referência**, logo/fotos reais, redes sociais e regras operacionais (limites/horário de coleta para vendedores). Nada disso pode ser inventado.
+**Publicação** (hospedagem ainda não definida; possivelmente Vercel). Antes: Gabriel e a mãe conferem os textos e o número de WhatsApp. Depois de publicar: `og:url` e `og:image`. Pendências: logo/fotos reais, redes sociais, aprovação da identidade visual e regras operacionais (limites/horário de coleta para vendedores). Nada disso pode ser inventado.
 
 ## Como retomar com este arquivo
 

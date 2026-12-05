@@ -1,14 +1,13 @@
-/* Cabeçalho fixo (sticky), em superfície escura para contraste
-   com o conteúdo claro da página. */
-
+/* Cabeçalho fixo em azul-marinho profundo, com filete amarelo */
 .cabecalho {
-  /* Em superfície escura, o foco fica amarelo (ver base.css) */
   --cor-foco: var(--cor-amarelo);
 
   position: sticky;
   top: 0;
   z-index: 50;
-  background-color: var(--cor-grafite);
+  border-bottom: 1px solid rgb(255 255 255 / 0.1);
+  border-top: 3px solid var(--cor-amarelo);
+  background-color: var(--cor-noite);
   color: var(--cor-texto-invertido);
 }
 
@@ -16,14 +15,14 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--esp-4);
-  min-height: var(--altura-cabecalho);
+  gap: var(--esp-3);
+  min-height: calc(var(--altura-cabecalho) - 4px);
 }
 
 .marca {
   display: flex;
   align-items: center;
-  gap: var(--esp-2);
+  gap: var(--esp-3);
   color: inherit;
   text-decoration: none;
 }
@@ -32,38 +31,48 @@
   display: grid;
   place-items: center;
   flex-shrink: 0;
-  width: 2rem;
-  height: 2rem;
+  width: 2.5rem;
+  height: 2.5rem;
   border-radius: var(--raio);
   background-color: var(--cor-amarelo);
-  color: var(--cor-grafite);
-  font-size: 1rem;
-  font-weight: var(--peso-negrito);
+  color: var(--cor-noite);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.marcaImagem {
+  flex-shrink: 0;
+  width: 3.25rem;
+  height: 2.75rem;
+  border-radius: var(--raio);
+  background-color: var(--cor-superficie);
+  /* O arquivo tem muita margem branca: "cover" corta o excesso em cima e embaixo */
+  object-fit: cover;
 }
 
 .marcaTexto {
   display: flex;
   flex-direction: column;
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
 .marcaNome {
-  font-size: 1.05rem;
-  font-weight: var(--peso-negrito);
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
 }
 
 .marcaDescricao {
-  font-size: 0.7rem;
+  color: var(--cor-texto-invertido-suave);
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--cor-amarelo);
 }
 
-/* Botão do menu: empurra a si mesmo e o CTA para a direita */
 .botaoMenu {
   display: grid;
   place-items: center;
-  width: 2.75rem; /* área de toque confortável (44px) */
+  width: 2.75rem;
   height: 2.75rem;
   margin-left: auto;
   padding: 0;
@@ -78,7 +87,6 @@
   color: var(--cor-amarelo);
 }
 
-/* Mobile: painel que abre logo abaixo do cabeçalho */
 .nav {
   display: none;
   position: absolute;
@@ -87,8 +95,8 @@
   right: 0;
   max-height: calc(100dvh - var(--altura-cabecalho));
   overflow-y: auto;
-  border-top: 1px solid rgb(255 255 255 / 0.12);
-  background-color: var(--cor-grafite);
+  background-color: var(--cor-noite);
+  box-shadow: var(--sombra-alta);
 }
 
 .navAberta {
@@ -104,37 +112,51 @@
 }
 
 .link {
+  position: relative;
   display: block;
   padding-block: var(--esp-3);
-  color: inherit;
+  color: var(--cor-texto-invertido-suave);
   font-size: 0.95rem;
+  font-weight: var(--peso-medio);
   text-decoration: none;
-  transition: color 0.15s ease;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.25rem;
+  height: 2px;
+  background-color: var(--cor-amarelo);
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
 }
 
 .link:hover {
-  color: var(--cor-amarelo);
+  color: var(--cor-texto-invertido);
+}
+
+.link:hover::after {
+  transform: scaleX(1);
 }
 
 .cta {
-  display: inline-flex;
-  align-items: center;
-  white-space: nowrap;
+  min-height: 2.75rem;
   padding: var(--esp-2) var(--esp-4);
-  border-radius: var(--raio-total);
-  background-color: var(--cor-amarelo);
-  color: var(--cor-grafite);
   font-size: 0.9rem;
-  font-weight: var(--peso-negrito);
-  text-decoration: none;
 }
 
-.cta:hover {
-  background-color: var(--cor-amarelo-escuro);
+@media (max-width: 22.4em) {
+  .marcaIcone,
+  .marcaImagem {
+    display: none;
+  }
 }
 
-/* A partir de 768px a navegação fica sempre visível, em linha */
-@media (min-width: 48em) {
+@media (min-width: 52em) {
   .botaoMenu {
     display: none;
   }
@@ -144,16 +166,18 @@
     position: static;
     max-height: none;
     overflow: visible;
-    border-top: 0;
+    background: none;
+    box-shadow: none;
   }
 
   .lista {
     flex-direction: row;
-    gap: var(--esp-5);
+    gap: clamp(0.875rem, 2vw, 2rem);
     padding: 0;
   }
 
   .link {
     padding-block: var(--esp-2);
+    font-size: 0.9rem;
   }
 }

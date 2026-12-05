@@ -1,0 +1,58 @@
+.fundo {
+  border-block: 1px solid var(--cor-borda);
+  background-color: var(--cor-superficie);
+}
+
+.grade {
+  display: grid;
+  gap: var(--esp-5);
+}
+
+.bloco {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-3);
+  padding: clamp(1.5rem, 4vw, 2rem);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-grande);
+  background-color: var(--cor-fundo);
+}
+
+.endereco {
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: var(--peso-semi);
+  line-height: 1.4;
+}
+
+.pendente {
+  padding: 0 var(--esp-2);
+  border: 1px dashed var(--cor-texto-secundario);
+  border-radius: var(--raio);
+  color: var(--cor-texto-secundario);
+  font-size: 0.85rem;
+}
+
+.botaoMapa {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.periodo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--esp-1) var(--esp-4);
+  padding-block: var(--esp-4);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.periodo dd {
+  font-weight: var(--peso-negrito);
+}
+
+@media (min-width: 48em) {
+  .grade {
+    grid-template-columns: 1fr 1fr;
+  }
+}

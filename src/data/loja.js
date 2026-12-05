@@ -11,15 +11,15 @@ export const loja = {
   descricao:
     'Ponto parceiro de logística do Mercado Livre: retirada de compras, despacho de vendas e devoluções.',
 
-  // Confirmado em 13/02/2026. CEP e ponto de referência continuam pendentes.
+  // Confirmado em 13/02/2026; CEP e ponto de referência em 05/12/2026.
   endereco: {
     logradouro: 'Rua Dinamarca',
     numero: '186',
     bairro: 'Paraíso',
     cidade: 'Divinópolis',
     uf: 'MG',
-    cep: null,
-    referencia: null,
+    cep: '35500-512',
+    referencia: 'Na rua da escola',
   },
 
   // Confirmado em 13/02/2026. Domingo não informado — não assumir.

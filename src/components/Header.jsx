@@ -2,6 +2,14 @@ import { useEffect, useRef, useState } from 'react'
 import { loja } from '../data/loja.js'
 import estilos from './Header.module.css'
 
+// Se existir src/assets/logo.(png|svg|webp), ela substitui o "D" provisório.
+const [logo] = Object.values(
+  import.meta.glob('../assets/logo.{png,svg,webp}', {
+    eager: true,
+    import: 'default',
+  }),
+)
+
 // Itens da navegação: âncoras para as seções da página.
 const itensNavegacao = [
   { id: 'servicos', rotulo: 'Serviços' },
@@ -40,13 +48,23 @@ function Header() {
     setMenuAberto(false)
   }
 
+  // Teclado: se o foco sair do cabeçalho, o menu fecha para não cobrir a página.
+  function aoPerderFoco(evento) {
+    const destino = evento.relatedTarget
+    if (destino && !evento.currentTarget.contains(destino)) fecharMenu()
+  }
+
   return (
-    <header id="topo" className={estilos.cabecalho}>
+    <header id="topo" className={estilos.cabecalho} onBlur={aoPerderFoco}>
       <div className={`container ${estilos.conteudo}`}>
         <a href="#topo" className={estilos.marca} onClick={fecharMenu}>
-          <span className={estilos.marcaIcone} aria-hidden="true">
-            D
-          </span>
+          {logo ? (
+            <img src={logo} alt="" className={estilos.marcaImagem} />
+          ) : (
+            <span className={estilos.marcaIcone} aria-hidden="true">
+              D
+            </span>
+          )}
           <span className={estilos.marcaTexto}>
             <strong className={estilos.marcaNome}>Dany Beer</strong>
             <span className={estilos.marcaDescricao}>Conveniência</span>
@@ -101,7 +119,7 @@ function Header() {
 
         <a
           href={whatsapp}
-          className={estilos.cta}
+          className={`botao botao-amarelo ${estilos.cta}`}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Falar no WhatsApp (abre em nova aba)"

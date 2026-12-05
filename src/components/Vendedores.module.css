@@ -1,0 +1,38 @@
+.fundo {
+  --cor-foco: var(--cor-amarelo);
+
+  background:
+    radial-gradient(40rem 22rem at 100% 100%, rgb(52 131 250 / 0.45), transparent 70%),
+    var(--cor-marinho);
+  color: var(--cor-texto-invertido);
+}
+
+.conteudo {
+  display: grid;
+  gap: var(--esp-6);
+}
+
+.conteudo > :first-child {
+  margin-bottom: 0;
+}
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--esp-4);
+  padding: var(--esp-6);
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: var(--raio-grande);
+  background-color: rgb(255 255 255 / 0.06);
+  font-size: 1.15rem;
+  font-weight: var(--peso-semi);
+}
+
+@media (min-width: 52em) {
+  .conteudo {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+    gap: var(--esp-8);
+  }
+}

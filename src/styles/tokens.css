@@ -1,44 +1,57 @@
 /**
  * Design tokens — fonte única de valores visuais do projeto.
- * Mudar a identidade visual = alterar este arquivo.
+ * Paleta inspirada no Mercado Livre (amarelo e azul), com um azul-marinho
+ * profundo como base da identidade própria.
  */
 
 :root {
   /* Paleta */
-  --cor-fundo: #faf8f3;
-  --cor-superficie: #ffffff;
-  --cor-grafite: #16181d;
-  --cor-texto: #16181d;
-  --cor-texto-secundario: #5c616b;
-  --cor-texto-invertido: #faf8f3;
-  --cor-borda: #e5e1d8;
-  --cor-amarelo: #f5b301;
-  --cor-amarelo-escuro: #d99a00;
-  --cor-terracota: #c2410c;
+  --cor-amarelo: #ffe600;
+  --cor-amarelo-escuro: #f2d200;
+  --cor-azul: #1f5fd0; /* botões e links: contraste AA com branco */
+  --cor-azul-claro: #3483fa; /* só decoração e ícones grandes */
+  --cor-azul-suave: #eaf1ff;
+  --cor-marinho: #1d2260;
+  --cor-noite: #12153f;
 
-  /* Indicador de foco (pode ser sobrescrito por componente em superfície escura) */
-  --cor-foco: var(--cor-grafite);
+  --cor-fundo: #f6f7fb;
+  --cor-superficie: #ffffff;
+  --cor-texto: #1a1d36;
+  --cor-texto-secundario: #565b75;
+  --cor-texto-invertido: #ffffff;
+  --cor-texto-invertido-suave: #c9cdea;
+  --cor-borda: #e3e6f0;
+  --cor-alerta: #b83a0a;
+  --cor-alerta-suave: #fff4ee;
+
+  /* Indicador de foco (sobrescrito em superfícies escuras) */
+  --cor-foco: var(--cor-azul);
 
   /* Tipografia */
   --fonte: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
     Arial, sans-serif;
   --peso-normal: 400;
   --peso-medio: 500;
+  --peso-semi: 600;
   --peso-negrito: 700;
 
   /* Escala de espaçamento (base 4px) */
-  --esp-1: 0.25rem; /* 4 */
-  --esp-2: 0.5rem; /* 8 */
-  --esp-3: 0.75rem; /* 12 */
-  --esp-4: 1rem; /* 16 */
-  --esp-5: 1.5rem; /* 24 */
-  --esp-6: 2rem; /* 32 */
-  --esp-7: 3rem; /* 48 */
-  --esp-8: 4rem; /* 64 */
+  --esp-1: 0.25rem;
+  --esp-2: 0.5rem;
+  --esp-3: 0.75rem;
+  --esp-4: 1rem;
+  --esp-5: 1.5rem;
+  --esp-6: 2rem;
+  --esp-7: 3rem;
+  --esp-8: 4rem;
+  --esp-secao: clamp(3.5rem, 2rem + 5vw, 6rem);
 
-  /* Formas e layout */
-  --raio: 0.5rem;
+  /* Formas, sombras e layout */
+  --raio: 0.625rem;
+  --raio-grande: 1rem;
   --raio-total: 999px;
-  --largura-conteudo: 70rem;
-  --altura-cabecalho: 4.5rem;
+  --sombra: 0 1px 2px rgb(18 21 63 / 0.06), 0 8px 24px rgb(18 21 63 / 0.06);
+  --sombra-alta: 0 24px 60px rgb(8 10 40 / 0.35);
+  --largura-conteudo: 72rem;
+  --altura-cabecalho: 4.75rem;
 }
