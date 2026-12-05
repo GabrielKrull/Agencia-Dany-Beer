@@ -30,12 +30,18 @@ function Devolucoes() {
 
         <div className={estilos.conteudo}>
           <ol className={estilos.passos}>
-            {passos.map((passo) => (
-              <li key={passo}>{passo}</li>
+            {passos.map((passo, indice) => (
+              <li
+                key={passo}
+                data-revelar="esquerda"
+                style={{ '--atraso': `${indice * 110}ms` }}
+              >
+                {passo}
+              </li>
             ))}
           </ol>
 
-          <div className={estilos.aviso}>
+          <div className={estilos.aviso} data-revelar="direita">
             <h3 className={estilos.avisoTitulo}>
               <svg
                 width="28"

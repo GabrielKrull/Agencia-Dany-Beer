@@ -55,3 +55,16 @@
   padding: 0 var(--esp-5) var(--esp-5);
   color: var(--cor-texto-secundario);
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .item[open] .resposta {
+    animation: abrir 0.35s ease;
+  }
+}
+
+@keyframes abrir {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}

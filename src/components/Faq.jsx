@@ -11,8 +11,13 @@ function Faq() {
         </TituloSecao>
 
         {/* <details>: abre e fecha sozinho, sem estado no React */}
-        {perguntas.map(({ pergunta, resposta }) => (
-          <details key={pergunta} className={estilos.item}>
+        {perguntas.map(({ pergunta, resposta }, indice) => (
+          <details
+            key={pergunta}
+            className={estilos.item}
+            data-revelar
+            style={{ '--atraso': `${indice * 70}ms` }}
+          >
             <summary className={estilos.pergunta}>{pergunta}</summary>
             <p className={estilos.resposta}>{resposta}</p>
           </details>

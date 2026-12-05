@@ -207,6 +207,12 @@ O site deve ser desenvolvido como projeto de portfólio e também para uso real.
 - Requer em Settings → Pages → Source: **GitHub Actions**, além de commit e push.
 - Endereço: https://gabrielkrull.github.io/Agencia-Dany-Beer/ (em desenvolvimento local, o site também abre em `/Agencia-Dany-Beer/`).
 
+### Animações (05/12/2026)
+
+- Site publicado e funcionando no GitHub Pages.
+- `hooks/useRevelar.js` + `styles/animacoes.css`: elementos com `data-revelar` surgem ao rolar. Animações de entrada no Hero, efeitos de hover, alerta pulsando e abertura do FAQ.
+- Respeitam "reduzir movimento". Verificação: lint, build e navegador (todos os elementos revelados, sem rolagem horizontal).
+
 ## Próximo passo ao retomar
 
 **Publicação** (hospedagem ainda não definida; possivelmente Vercel). Antes: Gabriel e a mãe conferem os textos e o número de WhatsApp. Depois de publicar: `og:url` e `og:image`. Pendências: logo/fotos reais, redes sociais, aprovação da identidade visual e regras operacionais (limites/horário de coleta para vendedores). Nada disso pode ser inventado.

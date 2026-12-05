@@ -23,7 +23,7 @@ function Vendedores() {
           Para quem vende em {loja.endereco.cidade}
         </TituloSecao>
 
-        <div className={estilos.contato}>
+        <div className={estilos.contato} data-revelar="direita">
           <p>Ficou com dúvida sobre o despacho?</p>
           <a
             href={linkWhatsapp}

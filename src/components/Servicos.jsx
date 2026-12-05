@@ -15,8 +15,8 @@ function Servicos() {
           O que você resolve aqui
         </TituloSecao>
         <ul className={estilos.grade}>
-          {servicos.map(({ id, ...dados }) => (
-            <li key={id}>
+          {servicos.map(({ id, ...dados }, indice) => (
+            <li key={id} data-revelar style={{ '--atraso': `${indice * 130}ms` }}>
               <CartaoServico {...dados} />
             </li>
           ))}

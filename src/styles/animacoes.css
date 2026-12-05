@@ -1,0 +1,44 @@
+/* Animações globais. Tudo respeita "reduzir movimento". */
+
+/* Revelação ao rolar (ver hooks/useRevelar.js) */
+[data-visivel='false'] {
+  opacity: 0;
+}
+
+[data-visivel='true'] {
+  animation: surgir 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) var(--atraso, 0ms) backwards;
+}
+
+[data-revelar='esquerda'][data-visivel='true'] {
+  animation-name: surgir-da-esquerda;
+}
+
+[data-revelar='direita'][data-visivel='true'] {
+  animation-name: surgir-da-direita;
+}
+
+/* O deslocamento lateral não pode criar rolagem horizontal */
+main {
+  overflow-x: clip;
+}
+
+@keyframes surgir {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+}
+
+@keyframes surgir-da-esquerda {
+  from {
+    opacity: 0;
+    transform: translateX(-32px);
+  }
+}
+
+@keyframes surgir-da-direita {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+}

@@ -34,7 +34,12 @@ function Retirada() {
         {/* <ol>: lista ordenada, porque os passos têm sequência */}
         <ol className={estilos.passos}>
           {passos.map((passo, indice) => (
-            <li key={passo.titulo} className={estilos.passo}>
+            <li
+              key={passo.titulo}
+              className={estilos.passo}
+              data-revelar
+              style={{ '--atraso': `${indice * 150}ms` }}
+            >
               <span className={estilos.numero} aria-hidden="true">
                 {indice + 1}
               </span>
@@ -46,7 +51,7 @@ function Retirada() {
           ))}
         </ol>
 
-        <div className={estilos.aviso}>
+        <div className={estilos.aviso} data-revelar>
           <p>
             <strong>Para retirar, basta o QR Code.</strong> Não é necessário
             apresentar documento.

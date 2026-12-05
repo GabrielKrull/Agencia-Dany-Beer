@@ -65,3 +65,28 @@
     transform: none;
   }
 }
+
+.icone {
+  transition: transform 0.3s ease;
+}
+
+.cartao:hover .icone {
+  transform: rotate(-8deg) scale(1.1);
+}
+
+.link span[aria-hidden] {
+  display: inline-block;
+  white-space: pre;
+  transition: transform 0.2s ease;
+}
+
+.link:hover span[aria-hidden] {
+  transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cartao:hover .icone,
+  .link:hover span[aria-hidden] {
+    transform: none;
+  }
+}

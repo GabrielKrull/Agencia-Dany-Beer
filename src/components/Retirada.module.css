@@ -55,3 +55,21 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .passo {
+    transition: transform 0.2s ease;
+  }
+
+  .passo:hover {
+    transform: translateY(-4px);
+  }
+
+  .numero {
+    transition: transform 0.3s ease;
+  }
+
+  .passo:hover .numero {
+    transform: scale(1.12);
+  }
+}

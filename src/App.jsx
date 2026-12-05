@@ -7,8 +7,11 @@ import Localizacao from './components/Localizacao.jsx'
 import Retirada from './components/Retirada.jsx'
 import Servicos from './components/Servicos.jsx'
 import Vendedores from './components/Vendedores.jsx'
+import { useRevelar } from './hooks/useRevelar.js'
 
 function App() {
+  useRevelar()
+
   return (
     <>
       <a href="#conteudo" className="skip-link">

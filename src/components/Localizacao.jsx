@@ -21,7 +21,7 @@ function Localizacao() {
         </TituloSecao>
 
         <div className={estilos.grade}>
-          <div className={estilos.bloco}>
+          <div className={estilos.bloco} data-revelar="esquerda">
             <h3>Endereço</h3>
             <address className={estilos.endereco}>{enderecoCompleto}</address>
             <p>
@@ -41,7 +41,7 @@ function Localizacao() {
             </a>
           </div>
 
-          <div className={estilos.bloco}>
+          <div className={estilos.bloco} data-revelar="direita">
             <h3>Horário de funcionamento</h3>
             <dl>
               {loja.horario.map((periodo) => (

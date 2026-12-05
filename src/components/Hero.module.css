@@ -2,6 +2,8 @@
   --cor-foco: var(--cor-amarelo);
 
   position: relative;
+  overflow: hidden;
+  isolation: isolate;
   padding-block: var(--esp-secao);
   background:
     radial-gradient(60rem 30rem at 90% -10%, rgb(52 131 250 / 0.38), transparent 70%),
@@ -124,5 +126,88 @@
   .conteudo {
     grid-template-columns: 7fr 5fr;
     gap: var(--esp-8);
+  }
+}
+
+/* Sublinhado amarelo que se desenha sob o destaque */
+.realce {
+  background: linear-gradient(var(--cor-azul-claro), var(--cor-azul-claro))
+    left bottom / 100% 0.1em no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .selo,
+  .titulo,
+  .texto,
+  .acoes,
+  .garantias li,
+  .cartao {
+    animation: entrar 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  }
+
+  .titulo {
+    animation-delay: 0.1s;
+  }
+
+  .texto {
+    animation-delay: 0.22s;
+  }
+
+  .acoes {
+    animation-delay: 0.34s;
+  }
+
+  .garantias li:nth-child(1) {
+    animation-delay: 0.5s;
+  }
+
+  .garantias li:nth-child(2) {
+    animation-delay: 0.62s;
+  }
+
+  .garantias li:nth-child(3) {
+    animation-delay: 0.74s;
+  }
+
+  .cartao {
+    animation-delay: 0.4s;
+  }
+
+  .realce {
+    animation: sublinhar 0.9s ease 0.8s backwards;
+  }
+
+  /* Luz suave que passeia no fundo */
+  .hero::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: -10rem;
+    right: -8rem;
+    width: 32rem;
+    height: 32rem;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgb(52 131 250 / 0.35), transparent 65%);
+    animation: flutuar 12s ease-in-out infinite alternate;
+    pointer-events: none;
+  }
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
+@keyframes sublinhar {
+  from {
+    background-size: 0 0.1em;
+  }
+}
+
+@keyframes flutuar {
+  to {
+    transform: translate(-14rem, 10rem) scale(1.25);
   }
 }

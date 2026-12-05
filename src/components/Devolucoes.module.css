@@ -81,3 +81,16 @@
     gap: var(--esp-7);
   }
 }
+
+/* O triângulo de alerta pulsa para chamar atenção à embalagem */
+@media (prefers-reduced-motion: no-preference) {
+  .avisoTitulo svg {
+    animation: pulsar 2s ease-in-out infinite;
+  }
+}
+
+@keyframes pulsar {
+  50% {
+    transform: scale(1.18);
+  }
+}
