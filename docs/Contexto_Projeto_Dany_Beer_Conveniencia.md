@@ -103,7 +103,7 @@ O site deve ser desenvolvido como projeto de portfólio e também para uso real.
 - O QR Code é suficiente para retirada; não exigir documento. Quem tem o QR pode retirar.
 - Devolução: somente no endereço que o aplicativo indicar; seguir as instruções do app.
 - Embalagem segura e lacrada para devolução é requisito importante a ser comunicado com destaque.
-- O endereço ainda não foi informado.
+- Endereço, horário e WhatsApp confirmados (ver "Dados confirmados").
 
 ### Decisões tomadas em 13/02/2026
 
@@ -132,9 +132,22 @@ O site deve ser desenvolvido como projeto de portfólio e também para uso real.
 - **Pendente de verificação visual**: Gabriel abre `npm run dev`.
 - Próxima: **Etapa 3** — menu mobile com `useState` (abrir/fechar, `Esc`, `aria-expanded`), completando o Header.
 
+### Estado do projeto (Etapa 3 concluída — 04/12/2026)
+
+- `Header.jsx`: menu mobile com `useState`, botão com `aria-expanded`/`aria-controls`, `useEffect` para fechar com `Esc` (devolvendo o foco ao botão via `useRef`) e fechamento ao clicar em um link. O link do WhatsApp agora vem de `src/data/loja.js`.
+- `Header.module.css`: painel abaixo do cabeçalho no mobile; navegação em linha a partir de 48em.
+- Verificação: lint limpo, build OK; testado no navegador em 320px (abrir, `Esc`, clique em link, sem rolagem horizontal) e em 768px (navegação em linha).
+- As âncoras do menu ainda não têm seções de destino.
+
+### Estado do projeto (Etapa 4 concluída — 04/12/2026)
+
+- `Hero.jsx` + `Hero.module.css`: título, texto de apresentação, CTAs ("Ver serviços" → `#servicos`; "Como chegar" → Google Maps, usando `mapaUrl` ou busca pelo endereço) e cartão com endereço e horário vindos de `loja.js`.
+- `base.css`: utilitário `.somente-leitor`. `App.jsx`: conteúdo provisório substituído pelo `Hero`.
+- Verificação: lint limpo, build OK; conferido no navegador em 320px e 1280px.
+
 ## Próximo passo ao retomar
 
-O ambiente React + Vite já está criado (Etapa 1 concluída). Retomar pela **Etapa 2: `tokens.css` + `base.css` + componente `Header`**, seguindo o padrão de etapas pequenas com verificação. Em paralelo, continuar cobrando do Gabriel as pendências: **endereço completo (rua, bairro, cidade, CEP, ponto de referência)**, horário de funcionamento, contato público, logo/fotos reais e eventuais regras operacionais (limites/horário de coleta para vendedores). Nada disso pode ser inventado.
+**Etapa 5: visão geral dos três serviços (`#servicos`)** — retirada, despacho e devolução, com dados em array e um componente de cartão reutilizável (props). Pendências a cobrar do Gabriel: **CEP e ponto de referência**, logo/fotos reais, redes sociais e regras operacionais (limites/horário de coleta para vendedores). Nada disso pode ser inventado.
 
 ## Como retomar com este arquivo
 

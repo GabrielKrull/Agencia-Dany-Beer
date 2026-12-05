@@ -59,24 +59,56 @@
   color: var(--cor-amarelo);
 }
 
-/* No mobile o menu de seções ainda não existe (vem na próxima etapa) */
+/* Botão do menu: empurra a si mesmo e o CTA para a direita */
+.botaoMenu {
+  display: grid;
+  place-items: center;
+  width: 2.75rem; /* área de toque confortável (44px) */
+  height: 2.75rem;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--raio);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.botaoMenu:hover {
+  color: var(--cor-amarelo);
+}
+
+/* Mobile: painel que abre logo abaixo do cabeçalho */
 .nav {
   display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: calc(100dvh - var(--altura-cabecalho));
+  overflow-y: auto;
+  border-top: 1px solid rgb(255 255 255 / 0.12);
+  background-color: var(--cor-grafite);
+}
+
+.navAberta {
+  display: block;
 }
 
 .lista {
   display: flex;
-  gap: var(--esp-5);
+  flex-direction: column;
   margin: 0;
-  padding: 0;
+  padding: var(--esp-2) var(--esp-4) var(--esp-4);
   list-style: none;
 }
 
 .link {
+  display: block;
+  padding-block: var(--esp-3);
   color: inherit;
   font-size: 0.95rem;
   text-decoration: none;
-  padding-block: var(--esp-2);
   transition: color 0.15s ease;
 }
 
@@ -101,8 +133,27 @@
   background-color: var(--cor-amarelo-escuro);
 }
 
+/* A partir de 768px a navegação fica sempre visível, em linha */
 @media (min-width: 48em) {
+  .botaoMenu {
+    display: none;
+  }
+
   .nav {
     display: block;
+    position: static;
+    max-height: none;
+    overflow: visible;
+    border-top: 0;
+  }
+
+  .lista {
+    flex-direction: row;
+    gap: var(--esp-5);
+    padding: 0;
+  }
+
+  .link {
+    padding-block: var(--esp-2);
   }
 }

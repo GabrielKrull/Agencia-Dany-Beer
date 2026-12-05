@@ -1,11 +1,7 @@
 import Header from './components/Header.jsx'
-import { loja } from './data/loja.js'
+import Hero from './components/Hero.jsx'
 
 function App() {
-  // Renderização condicional: enquanto o dado estiver pendente (null),
-  // exibimos um estado provisório em vez de inventar o endereço.
-  const cidade = loja.endereco.cidade ?? 'Endereço a confirmar'
-
   return (
     <>
       <a href="#conteudo" className="skip-link">
@@ -15,9 +11,7 @@ function App() {
       <Header />
 
       <main id="conteudo" tabIndex={-1}>
-        <h1>{loja.nome}</h1>
-        <p>{loja.descricao}</p>
-        <p>Cidade: {cidade}</p>
+        <Hero />
       </main>
     </>
   )
