@@ -201,6 +201,12 @@ O site deve ser desenvolvido como projeto de portfólio e também para uso real.
 - Título do Hero: "Retirada, despacho e devolução."
 - Gabriel pediu a logo do Mercado Livre no lugar do "D". Arquivo em `src/assets/logo.png`, exibido pelo `Header` (testado em 375 e 1280px). **Antes de publicar:** conferir se as regras de marca para parceiros permitem esse uso.
 
+### Publicação no GitHub Pages (05/12/2026)
+
+- Tela branca: o Pages servia o código-fonte da `main`. Correção: `base: '/Agencia-Dany-Beer/'` no `vite.config.js` e workflow `.github/workflows/deploy.yml` (build e publicação).
+- Requer em Settings → Pages → Source: **GitHub Actions**, além de commit e push.
+- Endereço: https://gabrielkrull.github.io/Agencia-Dany-Beer/ (em desenvolvimento local, o site também abre em `/Agencia-Dany-Beer/`).
+
 ## Próximo passo ao retomar
 
 **Publicação** (hospedagem ainda não definida; possivelmente Vercel). Antes: Gabriel e a mãe conferem os textos e o número de WhatsApp. Depois de publicar: `og:url` e `og:image`. Pendências: logo/fotos reais, redes sociais, aprovação da identidade visual e regras operacionais (limites/horário de coleta para vendedores). Nada disso pode ser inventado.
